@@ -2,7 +2,7 @@ import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
 import App from './App';
-import reportWebVitals from './reportWebVitals';
+
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
@@ -11,7 +11,38 @@ root.render(
   </React.StrictMode>
 );
 
-// If you want to start measuring performance in your app, pass a function
-// to log results (for example: reportWebVitals(console.log))
-// or send to an analytics endpoint. Learn more: https://bit.ly/CRA-vitals
-reportWebVitals();
+
+// import { useEffect, useState } from "react";
+
+// function App(){
+
+//   const [fetching,setFetching]=useState([]);
+
+//   useEffect(()=>{
+//     async function fetchData() {
+//       try{
+//         let response = await fetch("https://dummyjson.com/quotes");
+//         let data = await response.json();
+//         console.log(data);
+//         setFetching(data.quotes);
+//       }
+//       catch(err){
+//         console.log("Error is ",err);
+//       }
+//     }
+//     fetchData();
+//   },[]);
+
+
+//   return (
+//     <div>
+//       {fetching.slice(0, 10).map((item) => (
+//         <h1 key={item.id}>{item.id}-{item.quote}</h1>
+//       ))}
+//     </div>
+//   );
+ 
+// }
+
+
+// export default App;
